@@ -40,7 +40,7 @@ module clk_divider_tb;
     // Generate waveform
     initial begin
         $dumpfile("clock_divider.vcd");
-        $dumpvars(0, tb_clock_divider);
+        $dumpvars(0, clk_divider_tb);
     end
 
 endmodule

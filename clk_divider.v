@@ -4,7 +4,7 @@ module clk_divider
     input clk ,rst,
     output reg clk_out 
 );
-int count ;
+integer count;
 always@(posedge clk or posedge rst)
 begin
     if (rst) begin 
